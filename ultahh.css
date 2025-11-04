@@ -1,0 +1,133 @@
+body {
+  font-family: "Helvetica Neue", Arial, sans-serif; /* Font modern */
+  background-color: #f8f8f8; /* Latar belakang sangat terang */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  margin: 0;
+  padding: 20px;
+  box-sizing: border-box;
+}
+
+.undangan-kontainer {
+  background-color: #ffffff; /* Putih bersih */
+  border: none;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08); /* Bayangan lembut */
+  padding: 40px 50px;
+  max-width: 550px;
+  width: 100%;
+  text-align: center;
+  transition: transform 0.3s ease-in-out;
+}
+
+.undangan-kontainer:hover {
+  transform: translateY(-5px); /* Efek hover halus */
+}
+
+/* Warna Aksen Emas (Modern Gold) */
+:root {
+  --accent-color: #d4af37; /* Emas */
+  --text-color: #333333; /* Abu-abu gelap untuk teks */
+  --light-gray: #eeeeee; /* Abu-abu sangat terang */
+}
+
+/* Header */
+header h1 {
+  color: var(--accent-color); /* Judul warna Emas */
+  font-size: 2.5em;
+  font-weight: 300; /* Font tipis (light) */
+  letter-spacing: 2px;
+  margin-bottom: 5px;
+  text-transform: uppercase;
+}
+
+header h1::after {
+  content: "";
+  display: block;
+  width: 50px;
+  height: 2px;
+  background-color: var(--light-gray);
+  margin: 15px auto 25px;
+}
+
+/* Detail Acara */
+.detail-acara h2 {
+  color: var(--text-color);
+  font-size: 1.2em;
+  font-weight: 500;
+  margin-bottom: 5px;
+  text-transform: capitalize;
+}
+
+.nama-yang-ultah {
+  font-style: normal;
+  color: var(--text-color);
+  font-size: 0.9em;
+  margin-bottom: 30px;
+}
+
+.waktu-lokasi {
+  display: flex;
+  flex-direction: column;
+  gap: 10px; /* Jarak antar elemen */
+  margin-bottom: 30px;
+}
+
+.waktu-lokasi p {
+  background-color: var(--light-gray);
+  padding: 15px;
+  margin: 0;
+  border-radius: 5px;
+  font-size: 1em;
+  color: var(--text-color);
+  font-weight: 400;
+}
+
+.waktu-lokasi p b {
+  color: var(--accent-color); /* Detail penting diwarnai Emas */
+}
+
+/* Pesan Khusus */
+.pesan-khusus {
+  margin: 30px 0;
+  padding: 0;
+}
+
+.pesan-khusus p {
+  font-size: 1em;
+  color: #666;
+  line-height: 1.6;
+}
+
+/* Footer */
+footer {
+  margin-top: 25px;
+  border-top: 1px solid var(--light-gray);
+  padding-top: 20px;
+}
+
+footer p {
+  font-size: 0.85em;
+  color: #999;
+  line-height: 1.4;
+}
+
+.sampai-jumpa {
+  font-weight: 600;
+  color: var(--accent-color); /* Emas */
+  margin-top: 10px;
+  font-size: 1.1em;
+  letter-spacing: 1px;
+}
+
+/* Responsif (untuk layar kecil) */
+@media (max-width: 600px) {
+  .undangan-kontainer {
+    padding: 30px 20px;
+  }
+  header h1 {
+    font-size: 2em;
+  }
+}
